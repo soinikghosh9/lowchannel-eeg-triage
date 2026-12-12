@@ -1286,6 +1286,58 @@ def within_external(m, e37):
         m[f"WithinAgeCV{tag}"] = f3(rec["auc_age_cv"])
 
 
+def posthoc_e38(m, e38):
+    """A.14, post hoc: equivalence (TOST), an age + sex baseline, and the frontal add-on for FTD."""
+    if not e38 or e38.get("smoke"):
+        return
+
+    def p3(v):  # the tables print P < 0.001 as a bound, so only larger P values are checkable
+        return f3(v) if v >= 0.001 else None
+
+    for task, T in (("screening", "Screen"), ("dementia", "Dem")):
+        rec = e38["equivalence"][task]
+        for arm, A in (("eeg_alone", "EEG"), ("eeg_plus_age", "Both")):
+            t = rec[f"{arm}_b4_vs_b19"]
+            m[f"Eq{T}{A}Diff"] = sgn3(t["diff"])
+            m[f"Eq{T}{A}CI"] = ci(*t["ci95"])
+            m[f"Eq{T}{A}CI90"] = ci(*t["ci90"])
+            for mg in ("0.02", "0.03"):
+                m[f"Eq{T}{A}Tost{mg[-1]}"] = p3(t["p_tost"][mg])
+        for k, v in rec["auc"].items():
+            m[f"Eq{T}AUC_{k}"] = f3(v)
+
+    shift = []
+    for c, tag in (("ds004504", "DS"), ("BrainLat", "BL"), ("P-ADIC", "PA")):
+        bl = e38["baselines"][c]["baselines"]
+        for name, B in (("age", "Age"), ("age+sex", "AgeSex"), ("age+sex+education", "AgeSexEdu")):
+            if name not in bl:
+                continue
+            v = bl[name]
+            m[f"Base{tag}{B}AUC"] = f3(v["auc_baseline"])
+            m[f"Base{tag}{B}EEG"] = f3(v["auc_plus_eeg"])
+            m[f"Base{tag}{B}Inc"] = sgn3(v["inc"])
+            m[f"Base{tag}{B}CI"] = ci(*v["ci"])
+            m[f"Base{tag}{B}P"] = p3(v["p"])
+        shift.append(abs(bl["age+sex"]["inc"] - bl["age"]["inc"]))
+    m["BaseSexMaxShift"] = f3(max(shift))
+    m["BaseMMSEAUC"] = f3(e38["baselines"]["ds004504_mmse"]["auc_mmse_raw"])
+
+    fr = e38["frontal_addon"]["contrasts"]
+    for c, tag in (("ds004504", "DS"), ("BrainLat", "BL")):
+        for mon, v in fr["FTD"]["auc"][c].items():
+            m[f"AddonAUC{tag}_{mon}"] = f3(v)
+        d = fr["FTD"]["per_cohort"][c]["b4_fp_vs_b4"]
+        m[f"AddonFpInc{tag}"] = sgn3(d["diff"])
+        m[f"AddonFpInc{tag}CI"] = ci(*d["ci"])
+    for dx in ("FTD", "AD"):
+        for k, v in fr[dx]["pooled"].items():
+            m[f"Addon{dx}_{k}"] = sgn3(v["diff"])
+            m[f"Addon{dx}_{k}_CI"] = ci(*v["ci"])
+            m[f"Addon{dx}_{k}_P"] = p3(v["p"])
+            if "p_holm_addons" in v:
+                m[f"Addon{dx}_{k}_Holm"] = p3(v["p_holm_addons"])
+
+
 def check_recorded(m):
     """Without the manuscript: compare each recomputed quantity with the value the paper prints."""
     if not VALUES.exists():
@@ -1363,6 +1415,7 @@ def main():
              load("e34_acquisition_stress.json"), load("e35_external_transfer_all.json"),
              load("e31_external_extract.json"))
     within_external(m, load("e37_external_within_increment.json"))
+    posthoc_e38(m, load("e38_qa_checks.json"))
 
     # ---- verify rather than emit -------------------------------------------------------------
     import argparse

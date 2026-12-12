@@ -7,3 +7,6 @@ outputs/logs/
 
 __pycache__/
 *.pyc
+
+# Smoke runs are pipeline checks, never results
+outputs/results/*_SMOKE.json

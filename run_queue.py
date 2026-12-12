@@ -147,6 +147,9 @@ STAGES = [
     ("e37", ["experiments/e37_external_within_increment.py"],
      "each external cohort's increment over age, fitted and tested within the cohort", False,
      "results/e37_external_within_increment.json"),
+    ("e38", ["experiments/e38_qa_checks.py"],
+     "post hoc checks (A.14): equivalence, age + sex baseline, frontal add-on for FTD", False,
+     "results/e38_qa_checks.json"),
     # Figure 1 is a diagrams.net drawing (outputs/figures/fig1_framework.drawio); e29 also
     # draws the montage strip it embeds.
     ("e29", ["experiments/e29_montage_map.py"],

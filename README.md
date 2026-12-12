@@ -17,7 +17,7 @@ harmonisation/      one preprocessing pipeline for every cohort (notch, band-pas
                     ICA + ICLabel, resampling) and the dataset loaders
 eegbudget/          montages, digitisation budgets, the 17 qEEG features, the age-conditioned
                     (normative) reference, cross-validation and paired inference
-experiments/        h00 harmonise -> e00 spine -> e01 features -> e02...e37 analyses and figures;
+experiments/        h00 harmonise -> e00 spine -> e01 features -> e02...e38 analyses and figures;
                     e07 verifies every number printed in the paper against outputs/results
 tools/              Figure 1 patch (text, montage strip)
 outputs/results/    the aggregate result files behind every reported number
@@ -71,6 +71,7 @@ python experiments/e31_external_extract.py && python experiments/e33_external_pl
 python experiments/e32_stress_extract.py && python experiments/e34_acquisition_stress.py
 python experiments/e35_external_transfer_all.py
 python experiments/e37_external_within_increment.py
+python experiments/e38_qa_checks.py           # post hoc checks of appendix A.14 (~25 s)
 python experiments/e07_numbers.py          # verify every number the paper reports
 ```
 
