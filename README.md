@@ -1,8 +1,8 @@
 # Low-channel EEG cognitive triage: placement, age referencing and output design
 
 Code for *Decomposing a clinical EEG montage for low-channel cognitive triage: placement, age
-referencing and output design* (Ghosh, Chaurasia, Sharma and Sharma; NeurIPS 2026 Workshop: Global
-South AI).
+referencing and output design* (Ghosh, Chaurasia, Sharma and Sharma; NeurIPS 2026 affinity event:
+Global South AI).
 
 A 19-channel clinical EEG montage is re-derived, in silico, as the low-channel devices a
 low-resource clinic could afford (16 montages, 22 sampling-rate by bit-depth settings, 4
@@ -110,7 +110,7 @@ value the paper prints, recorded in `outputs/results/paper_values.json` (956 qua
   title     = {Decomposing a clinical {EEG} montage for low-channel cognitive triage:
                placement, age referencing and output design},
   author    = {Ghosh, Soinik and Chaurasia, Rameshwar Nath and Sharma, Shiru and Sharma, Neeraj},
-  booktitle = {NeurIPS 2026 Workshop on Global South AI},
+  booktitle = {Global South AI, affinity event at NeurIPS 2026},
   year      = {2026}
 }
 ```
