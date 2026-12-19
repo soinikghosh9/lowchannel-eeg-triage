@@ -1286,6 +1286,27 @@ def within_external(m, e37):
         m[f"WithinAgeCV{tag}"] = f3(rec["auc_age_cv"])
 
 
+def protocol_e39(m, e39):
+    """A.15, post hoc: photic stimulation in CAUEEG and the increment over age."""
+    if not e39:
+        return
+    for g in ("CN", "DEM", "MCI"):
+        m[f"Photic{g}Has"] = pct(e39["phase_by_group"][g]["has_photic"])
+        m[f"Photic{g}Share"] = pct(e39["phase_by_group"][g]["photic_share"])
+    for k, (a, n) in e39["controls_with_photic"].items():
+        m[f"PhoticCtrl_{k}"] = f"{a} of the {n}"
+    for c, v in e39["contrasts"].items():
+        m[f"PhoticShareAUC_{c}"] = f3(v["full_sample"]["auc_photic_share"])
+        m[f"PhoticMaxShift_{c}"] = f3(abs(v["matched"]["b19|nophotic"]["vs_paper_windows"]["diff"]))
+        for e in ("b19", "b4"):
+            rows = {a: v["matched"][f"{e}|{a}"]["increment"] for a in ("paper", "nophotic", "prephotic")}
+            rows["pathway"] = v["photic_pathway_only"][f"{e}|nophotic_windows_increment"]
+            rows["covariate"] = v["full_sample"][f"{e}|increment_over_age_and_photic"]
+            for a, t in rows.items():
+                m[f"Photic_{c}_{e}_{a}"] = sgn3(t["diff"])
+                m[f"Photic_{c}_{e}_{a}_CI"] = ci(*t["ci"])
+
+
 def posthoc_e38(m, e38):
     """A.14, post hoc: equivalence (TOST), an age + sex baseline, and the frontal add-on for FTD."""
     if not e38 or e38.get("smoke"):
@@ -1416,6 +1437,7 @@ def main():
              load("e31_external_extract.json"))
     within_external(m, load("e37_external_within_increment.json"))
     posthoc_e38(m, load("e38_qa_checks.json"))
+    protocol_e39(m, load("e39_eye_state_audit.json"))
 
     # ---- verify rather than emit -------------------------------------------------------------
     import argparse

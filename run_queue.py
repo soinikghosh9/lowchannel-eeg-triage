@@ -150,6 +150,9 @@ STAGES = [
     ("e38", ["experiments/e38_qa_checks.py"],
      "post hoc checks (A.14): equivalence, age + sex baseline, frontal add-on for FTD", False,
      "results/e38_qa_checks.json"),
+    ("e39", ["experiments/e39_eye_state_audit.py"],
+     "does photic stimulation in CAUEEG explain the increment over age (A.15)", False,
+     "results/e39_eye_state_audit.json"),
     # Figure 1 is a diagrams.net drawing (outputs/figures/fig1_framework.drawio); e29 also
     # draws the montage strip it embeds.
     ("e29", ["experiments/e29_montage_map.py"],

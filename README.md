@@ -4,6 +4,8 @@ Code for *Decomposing a clinical EEG montage for low-channel cognitive triage: p
 referencing and output design* (Ghosh, Chaurasia, Sharma and Sharma; NeurIPS 2026 affinity event:
 Global South AI).
 
+![Study overview. A clinical 19-channel EEG recording is re-derived as low-channel devices, scored by one fixed classifier family, and compared with age.](outputs/figures/fig1_framework.png)
+
 A 19-channel clinical EEG montage is re-derived, in silico, as the low-channel devices a
 low-resource clinic could afford (16 montages, 22 sampling-rate by bit-depth settings, 4
 preprocessing arms, and injected field faults). Every condition is scored by one fixed classifier and
@@ -17,7 +19,7 @@ harmonisation/      one preprocessing pipeline for every cohort (notch, band-pas
                     ICA + ICLabel, resampling) and the dataset loaders
 eegbudget/          montages, digitisation budgets, the 17 qEEG features, the age-conditioned
                     (normative) reference, cross-validation and paired inference
-experiments/        h00 harmonise -> e00 spine -> e01 features -> e02...e38 analyses and figures;
+experiments/        h00 harmonise -> e00 spine -> e01 features -> e02...e39 analyses and figures;
                     e07 verifies every number printed in the paper against outputs/results
 tools/              Figure 1 patch (text, montage strip)
 outputs/results/    the aggregate result files behind every reported number
@@ -72,6 +74,7 @@ python experiments/e32_stress_extract.py && python experiments/e34_acquisition_s
 python experiments/e35_external_transfer_all.py
 python experiments/e37_external_within_increment.py
 python experiments/e38_qa_checks.py           # post hoc checks of appendix A.14 (~25 s)
+python experiments/e39_eye_state_audit.py     # photic-stimulation check of appendix A.15 (~1 min)
 python experiments/e07_numbers.py          # verify every number the paper reports
 ```
 
@@ -115,7 +118,7 @@ value the paper prints, recorded in `outputs/results/paper_values.json` (956 qua
 }
 ```
 
-Please also cite the datasets you use (see the table above and `paper/references.bib`).
+Please also cite the datasets you use (see the table above).
 
 ## License
 

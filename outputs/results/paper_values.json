@@ -136,11 +136,11 @@
     "value": "-0.042"
   },
   "AddonAD_b4_f78_vs_b19_P": {
-    "count": 4,
+    "count": 8,
     "value": "0.022"
   },
   "AddonAD_b4_f78_vs_b4": {
-    "count": 5,
+    "count": 6,
     "value": "+0.003"
   },
   "AddonAD_b4_f78_vs_b4_CI": {
@@ -160,7 +160,7 @@
     "value": "0.038"
   },
   "AddonAD_b4_fp_vs_b4": {
-    "count": 9,
+    "count": 11,
     "value": "-0.002"
   },
   "AddonAD_b4_fp_vs_b4_CI": {
@@ -188,7 +188,7 @@
     "value": "[-0.091, +0.006]"
   },
   "AddonAD_b4_vs_b19_P": {
-    "count": 1,
+    "count": 2,
     "value": "0.086"
   },
   "AddonAUCBL_b19": {
@@ -224,11 +224,11 @@
     "value": "0.735"
   },
   "AddonFTD_b4_f78_vs_b19_P": {
-    "count": 5,
+    "count": 7,
     "value": "0.028"
   },
   "AddonFTD_b4_f78_vs_b4": {
-    "count": 3,
+    "count": 4,
     "value": "+0.068"
   },
   "AddonFTD_b4_f78_vs_b4_CI": {
@@ -236,11 +236,11 @@
     "value": "[-0.005, +0.141]"
   },
   "AddonFTD_b4_f78_vs_b4_Holm": {
-    "count": 1,
+    "count": 2,
     "value": "0.069"
   },
   "AddonFTD_b4_f78_vs_b4_P": {
-    "count": 1,
+    "count": 2,
     "value": "0.069"
   },
   "AddonFTD_b4_fp_vs_b19": {
@@ -256,7 +256,7 @@
     "value": "0.030"
   },
   "AddonFTD_b4_fp_vs_b4": {
-    "count": 1,
+    "count": 2,
     "value": "+0.094"
   },
   "AddonFTD_b4_fp_vs_b4_CI": {
@@ -264,15 +264,15 @@
     "value": "[+0.021, +0.167]"
   },
   "AddonFTD_b4_fp_vs_b4_Holm": {
-    "count": 2,
+    "count": 3,
     "value": "0.023"
   },
   "AddonFTD_b4_fp_vs_b4_P": {
-    "count": 10,
+    "count": 12,
     "value": "0.012"
   },
   "AddonFTD_b4_fp_vs_b4_f78": {
-    "count": 4,
+    "count": 5,
     "value": "+0.018"
   },
   "AddonFTD_b4_fp_vs_b4_f78_CI": {
@@ -284,11 +284,11 @@
     "value": "0.547"
   },
   "AddonFTD_b4_vs_b19_P": {
-    "count": 15,
+    "count": 19,
     "value": "0.002"
   },
   "AddonFpIncBL": {
-    "count": 4,
+    "count": 5,
     "value": "+0.039"
   },
   "AddonFpIncBLCI": {
@@ -356,7 +356,7 @@
     "value": "0.68"
   },
   "BalAccAgeScreen": {
-    "count": 11,
+    "count": 12,
     "value": "0.71"
   },
   "BalAccBothDem": {
@@ -524,7 +524,7 @@
     "value": "0.675"
   },
   "BasePAAgeSexInc": {
-    "count": 2,
+    "count": 4,
     "value": "+0.052"
   },
   "BasePAAgeSexP": {
@@ -532,7 +532,7 @@
     "value": "0.419"
   },
   "BaseSexMaxShift": {
-    "count": 5,
+    "count": 7,
     "value": "0.028"
   },
   "BestDeepModel": {
@@ -620,31 +620,31 @@
     "value": "-0.041"
   },
   "DeepMarginScreenHi": {
-    "count": 6,
+    "count": 8,
     "value": "+0.025"
   },
   "DesignDelta02": {
-    "count": 53,
+    "count": 72,
     "value": "0.02"
   },
   "DesignDelta03": {
-    "count": 71,
+    "count": 80,
     "value": "0.03"
   },
   "DesignDelta04": {
-    "count": 57,
+    "count": 71,
     "value": "0.04"
   },
   "DesignDelta05": {
-    "count": 34,
+    "count": 44,
     "value": "0.05"
   },
   "DesignDelta06": {
-    "count": 35,
+    "count": 39,
     "value": "0.06"
   },
   "DesignDelta08": {
-    "count": 15,
+    "count": 17,
     "value": "0.08"
   },
   "DesignN03": {
@@ -784,7 +784,7 @@
     "value": "0.734"
   },
   "EasyCogBlocksVerified": {
-    "count": 3,
+    "count": 5,
     "value": "yes"
   },
   "EasyCogInc": {
@@ -952,7 +952,7 @@
     "value": "0.076"
   },
   "EqDemEEGTost3": {
-    "count": 10,
+    "count": 11,
     "value": "0.007"
   },
   "EqScreenAUC_b19_both": {
@@ -1052,7 +1052,7 @@
     "value": "0.856"
   },
   "ExtOpGranularity": {
-    "count": 9,
+    "count": 11,
     "value": "0.034"
   },
   "ExtPrev": {
@@ -1208,7 +1208,7 @@
     "value": "0.50"
   },
   "F1NormMCIFive": {
-    "count": 2,
+    "count": 4,
     "value": "0.12"
   },
   "F1NormMCITwenty": {
@@ -1276,19 +1276,19 @@
     "value": "224"
   },
   "FoldSDDem": {
-    "count": 15,
+    "count": 19,
     "value": "0.002"
   },
   "FoldSDMCI": {
-    "count": 1,
+    "count": 2,
     "value": "0.005"
   },
   "FoldSDMax": {
-    "count": 10,
+    "count": 11,
     "value": "0.007"
   },
   "FoldSDScreen": {
-    "count": 15,
+    "count": 19,
     "value": "0.002"
   },
   "GapCompSMI": {
@@ -1304,7 +1304,7 @@
     "value": "-0.038"
   },
   "IncAt69ScreenSlow": {
-    "count": 4,
+    "count": 6,
     "value": "+0.024"
   },
   "IncAtSmallDem": {
@@ -1324,23 +1324,31 @@
     "value": "[+0.002, +0.032]"
   },
   "IncCIScreen": {
-    "count": 2,
+    "count": 3,
     "value": "[+0.026, +0.056]"
+  },
+  "IncCIScreenEight": {
+    "count": 1,
+    "value": "[+0.023, +0.052]"
   },
   "IncCIScreenFull": {
-    "count": 2,
+    "count": 3,
     "value": "[+0.026, +0.056]"
   },
+  "IncCIScreenTwo": {
+    "count": 1,
+    "value": "[+0.027, +0.056]"
+  },
   "IncCompAll": {
-    "count": 17,
+    "count": 20,
     "value": "+0.041"
   },
   "IncCompClean": {
-    "count": 3,
+    "count": 4,
     "value": "+0.031"
   },
   "IncCompSMI": {
-    "count": 4,
+    "count": 7,
     "value": "+0.056"
   },
   "IncDem": {
@@ -1356,7 +1364,7 @@
     "value": "+0.017"
   },
   "IncFeatScreen": {
-    "count": 17,
+    "count": 20,
     "value": "+0.041"
   },
   "IncFullScreen": {
@@ -1380,7 +1388,7 @@
     "value": "0.0075"
   },
   "IncScreen": {
-    "count": 17,
+    "count": 20,
     "value": "+0.041"
   },
   "IncScreenEight": {
@@ -1388,19 +1396,19 @@
     "value": "+0.038"
   },
   "IncScreenFour": {
-    "count": 8,
+    "count": 9,
     "value": "+0.037"
   },
   "IncScreenFull": {
-    "count": 17,
+    "count": 20,
     "value": "+0.041"
   },
   "IncScreenTwo": {
-    "count": 17,
+    "count": 20,
     "value": "+0.041"
   },
   "IncSpan": {
-    "count": 9,
+    "count": 10,
     "value": "0.037"
   },
   "LRnegAgeDem": {
@@ -1444,7 +1452,7 @@
     "value": "0.86"
   },
   "LRnegNormScreen": {
-    "count": 11,
+    "count": 12,
     "value": "0.71"
   },
   "LadderDrop": {
@@ -1468,7 +1476,7 @@
     "value": "[-0.077, -0.012]"
   },
   "MarginDeepWithin": {
-    "count": 6,
+    "count": 8,
     "value": "+0.025"
   },
   "MarginDemFour": {
@@ -1504,7 +1512,7 @@
     "value": "-0.063"
   },
   "MechAsymmetryAlphaFrontal": {
-    "count": 5,
+    "count": 7,
     "value": "0.028"
   },
   "MechAsymmetryAlphaTemporal": {
@@ -1520,7 +1528,7 @@
     "value": "0.135"
   },
   "MechHjorthMobilityFrontal": {
-    "count": 1,
+    "count": 2,
     "value": "0.019"
   },
   "MechHjorthMobilityTemporal": {
@@ -1540,7 +1548,7 @@
     "value": "0.080"
   },
   "MechRelAlphaFrontal": {
-    "count": 6,
+    "count": 7,
     "value": "0.039"
   },
   "MechRelAlphaTemporal": {
@@ -1552,7 +1560,7 @@
     "value": "0.172"
   },
   "MechRelDeltaFrontal": {
-    "count": 9,
+    "count": 10,
     "value": "0.010"
   },
   "MechRelDeltaTemporal": {
@@ -1560,11 +1568,11 @@
     "value": "0.065"
   },
   "MechRelGammaFrontal": {
-    "count": 4,
+    "count": 8,
     "value": "0.036"
   },
   "MechRelGammaTemporal": {
-    "count": 9,
+    "count": 10,
     "value": "0.037"
   },
   "MechSlowingRatioFrontal": {
@@ -1576,19 +1584,19 @@
     "value": "0.032"
   },
   "MechSpectralEdge95Temporal": {
-    "count": 1,
+    "count": 3,
     "value": "0.072"
   },
   "MechSpectralEntropyFrontal": {
-    "count": 10,
+    "count": 11,
     "value": "0.007"
   },
   "MechSpectralEntropyTemporal": {
-    "count": 1,
+    "count": 2,
     "value": "0.086"
   },
   "MechSpectralMedianFrontal": {
-    "count": 4,
+    "count": 5,
     "value": "0.026"
   },
   "MechSpectralMedianTemporal": {
@@ -1615,8 +1623,12 @@
     "count": 5,
     "value": "459"
   },
+  "NCtrlClean": {
+    "count": 1,
+    "value": "273"
+  },
   "NCtrlSMI": {
-    "count": 2,
+    "count": 3,
     "value": "186"
   },
   "NDem": {
@@ -1644,7 +1656,7 @@
     "value": "876"
   },
   "NNeededDemFull": {
-    "count": 4,
+    "count": 6,
     "value": "120"
   },
   "NNeededScreenFull": {
@@ -1728,7 +1740,7 @@
     "value": "5 of 6"
   },
   "NSMI": {
-    "count": 2,
+    "count": 3,
     "value": "186"
   },
   "NScreen": {
@@ -1740,7 +1752,7 @@
     "value": "0.403"
   },
   "OpDementiaAgeFourDSpec": {
-    "count": 19,
+    "count": 23,
     "value": "+0.06"
   },
   "OpDementiaAgeFourSens": {
@@ -1752,7 +1764,7 @@
     "value": "0.403"
   },
   "OpDementiaAgeFullDSpec": {
-    "count": 19,
+    "count": 23,
     "value": "+0.06"
   },
   "OpDementiaAgeFullSens": {
@@ -1764,7 +1776,7 @@
     "value": "0.723"
   },
   "OpDementiaBothFourDSpec": {
-    "count": 33,
+    "count": 34,
     "value": "-0.01"
   },
   "OpDementiaBothFourSens": {
@@ -1776,7 +1788,7 @@
     "value": "0.751"
   },
   "OpDementiaBothFullDSpec": {
-    "count": 33,
+    "count": 34,
     "value": "-0.01"
   },
   "OpDementiaBothFullSens": {
@@ -1800,7 +1812,7 @@
     "value": "0.862"
   },
   "OpDementiaEEGFullDSpec": {
-    "count": 53,
+    "count": 62,
     "value": "+0.03"
   },
   "OpDementiaEEGFullSens": {
@@ -1828,15 +1840,15 @@
     "value": "+0.17"
   },
   "OpDementiaNormFullSens": {
-    "count": 11,
+    "count": 12,
     "value": "0.71"
   },
   "OpMaxDevAge": {
-    "count": 35,
+    "count": 39,
     "value": "0.06"
   },
   "OpMaxDevBoth": {
-    "count": 57,
+    "count": 71,
     "value": "0.04"
   },
   "OpMaxDevEEG": {
@@ -1852,7 +1864,7 @@
     "value": "0.403"
   },
   "OpScreeningAgeFourDSpec": {
-    "count": 19,
+    "count": 23,
     "value": "+0.06"
   },
   "OpScreeningAgeFourSens": {
@@ -1864,7 +1876,7 @@
     "value": "0.403"
   },
   "OpScreeningAgeFullDSpec": {
-    "count": 19,
+    "count": 23,
     "value": "+0.06"
   },
   "OpScreeningAgeFullSens": {
@@ -1888,7 +1900,7 @@
     "value": "0.740"
   },
   "OpScreeningBothFullDSpec": {
-    "count": 33,
+    "count": 34,
     "value": "-0.01"
   },
   "OpScreeningBothFullSens": {
@@ -1912,7 +1924,7 @@
     "value": "0.854"
   },
   "OpScreeningEEGFullDSpec": {
-    "count": 33,
+    "count": 34,
     "value": "-0.01"
   },
   "OpScreeningEEGFullSens": {
@@ -1924,7 +1936,7 @@
     "value": "0.802"
   },
   "OpScreeningNormFourDSpec": {
-    "count": 19,
+    "count": 23,
     "value": "+0.06"
   },
   "OpScreeningNormFourSens": {
@@ -1940,19 +1952,19 @@
     "value": "+0.10"
   },
   "OpScreeningNormFullSens": {
-    "count": 11,
+    "count": 12,
     "value": "0.71"
   },
   "OpWorstAgeOver": {
-    "count": 19,
+    "count": 23,
     "value": "+0.06"
   },
   "OpWorstAgeUnder": {
-    "count": 33,
+    "count": 39,
     "value": "+0.00"
   },
   "OpWorstBothOver": {
-    "count": 33,
+    "count": 39,
     "value": "+0.00"
   },
   "OpWorstBothUnder": {
@@ -1960,7 +1972,7 @@
     "value": "-0.04"
   },
   "OpWorstEEGOver": {
-    "count": 53,
+    "count": 62,
     "value": "+0.03"
   },
   "OpWorstEEGUnder": {
@@ -1972,7 +1984,7 @@
     "value": "+0.17"
   },
   "OpWorstNormUnder": {
-    "count": 33,
+    "count": 39,
     "value": "+0.00"
   },
   "PAltHolmIncDem": {
@@ -2124,7 +2136,7 @@
     "value": "0.43"
   },
   "PPVNormMCIFive": {
-    "count": 15,
+    "count": 17,
     "value": "0.08"
   },
   "PPVNormMCITen": {
@@ -2204,11 +2216,11 @@
     "value": "+0.033"
   },
   "PTestPosteriorFrontalScreen": {
-    "count": 8,
+    "count": 9,
     "value": "+0.037"
   },
   "PTestTemporalFrontalDem": {
-    "count": 3,
+    "count": 4,
     "value": "+0.054"
   },
   "PTestTemporalFrontalScreen": {
@@ -2216,15 +2228,19 @@
     "value": "+0.058"
   },
   "PTestTwoFrontalDem": {
-    "count": 4,
+    "count": 7,
     "value": "+0.056"
   },
   "PTestTwoFrontalOneDem": {
-    "count": 4,
+    "count": 7,
     "value": "+0.056"
   },
+  "PTestTwoFrontalOneScreen": {
+    "count": 1,
+    "value": "+0.073"
+  },
   "PTestTwoFrontalScreen": {
-    "count": 4,
+    "count": 7,
     "value": "+0.056"
   },
   "PTestTwoFullDem": {
@@ -2236,15 +2252,15 @@
     "value": "+0.006"
   },
   "PTestTwoGanglionDem": {
-    "count": 1,
+    "count": 3,
     "value": "+0.020"
   },
   "PTestTwoGanglionScreen": {
-    "count": 3,
+    "count": 7,
     "value": "+0.022"
   },
   "PTestTwoInsightDem": {
-    "count": 1,
+    "count": 3,
     "value": "+0.020"
   },
   "PTestTwoInsightScreen": {
@@ -2252,12 +2268,304 @@
     "value": "+0.017"
   },
   "PTestTwoMuseDem": {
-    "count": 3,
+    "count": 7,
     "value": "+0.022"
   },
   "PTestTwoMuseScreen": {
-    "count": 2,
+    "count": 3,
     "value": "+0.014"
+  },
+  "PhoticCNHas": {
+    "count": 1,
+    "value": "45\\%"
+  },
+  "PhoticCNShare": {
+    "count": 1,
+    "value": "8\\%"
+  },
+  "PhoticCtrl_complaint": {
+    "count": 1,
+    "value": "167 of the 186"
+  },
+  "PhoticCtrl_no_complaint": {
+    "count": 1,
+    "value": "41 of the 273"
+  },
+  "PhoticDEMHas": {
+    "count": 1,
+    "value": "93\\%"
+  },
+  "PhoticDEMShare": {
+    "count": 1,
+    "value": "15\\%"
+  },
+  "PhoticMCIHas": {
+    "count": 2,
+    "value": "92\\%"
+  },
+  "PhoticMCIShare": {
+    "count": 1,
+    "value": "16\\%"
+  },
+  "PhoticMaxShift_dementia": {
+    "count": 12,
+    "value": "0.001"
+  },
+  "PhoticMaxShift_mci": {
+    "count": 12,
+    "value": "0.001"
+  },
+  "PhoticMaxShift_screening": {
+    "count": 7,
+    "value": "0.000"
+  },
+  "PhoticShareAUC_mci": {
+    "count": 3,
+    "value": "0.723"
+  },
+  "PhoticShareAUC_screening": {
+    "count": 1,
+    "value": "0.717"
+  },
+  "Photic_dementia_b19_covariate": {
+    "count": 3,
+    "value": "+0.046"
+  },
+  "Photic_dementia_b19_covariate_CI": {
+    "count": 1,
+    "value": "[+0.029, +0.062]"
+  },
+  "Photic_dementia_b19_nophotic": {
+    "count": 3,
+    "value": "+0.071"
+  },
+  "Photic_dementia_b19_nophotic_CI": {
+    "count": 1,
+    "value": "[+0.048, +0.094]"
+  },
+  "Photic_dementia_b19_paper": {
+    "count": 2,
+    "value": "+0.072"
+  },
+  "Photic_dementia_b19_paper_CI": {
+    "count": 2,
+    "value": "[+0.049, +0.095]"
+  },
+  "Photic_dementia_b19_pathway": {
+    "count": 1,
+    "value": "+0.087"
+  },
+  "Photic_dementia_b19_pathway_CI": {
+    "count": 1,
+    "value": "[+0.054, +0.120]"
+  },
+  "Photic_dementia_b19_prephotic": {
+    "count": 2,
+    "value": "+0.072"
+  },
+  "Photic_dementia_b19_prephotic_CI": {
+    "count": 2,
+    "value": "[+0.049, +0.095]"
+  },
+  "Photic_dementia_b4_covariate": {
+    "count": 2,
+    "value": "+0.044"
+  },
+  "Photic_dementia_b4_covariate_CI": {
+    "count": 1,
+    "value": "[+0.028, +0.061]"
+  },
+  "Photic_dementia_b4_nophotic": {
+    "count": 3,
+    "value": "+0.071"
+  },
+  "Photic_dementia_b4_nophotic_CI": {
+    "count": 1,
+    "value": "[+0.049, +0.093]"
+  },
+  "Photic_dementia_b4_paper": {
+    "count": 1,
+    "value": "+0.069"
+  },
+  "Photic_dementia_b4_paper_CI": {
+    "count": 1,
+    "value": "[+0.047, +0.091]"
+  },
+  "Photic_dementia_b4_pathway": {
+    "count": 1,
+    "value": "+0.086"
+  },
+  "Photic_dementia_b4_pathway_CI": {
+    "count": 1,
+    "value": "[+0.052, +0.120]"
+  },
+  "Photic_dementia_b4_prephotic": {
+    "count": 4,
+    "value": "+0.068"
+  },
+  "Photic_dementia_b4_prephotic_CI": {
+    "count": 1,
+    "value": "[+0.046, +0.091]"
+  },
+  "Photic_mci_b19_covariate": {
+    "count": 4,
+    "value": "+0.013"
+  },
+  "Photic_mci_b19_covariate_CI": {
+    "count": 1,
+    "value": "[+0.001, +0.025]"
+  },
+  "Photic_mci_b19_nophotic": {
+    "count": 5,
+    "value": "+0.018"
+  },
+  "Photic_mci_b19_nophotic_CI": {
+    "count": 1,
+    "value": "[+0.002, +0.034]"
+  },
+  "Photic_mci_b19_paper": {
+    "count": 2,
+    "value": "+0.019"
+  },
+  "Photic_mci_b19_paper_CI": {
+    "count": 1,
+    "value": "[+0.003, +0.034]"
+  },
+  "Photic_mci_b19_pathway": {
+    "count": 4,
+    "value": "+0.013"
+  },
+  "Photic_mci_b19_pathway_CI": {
+    "count": 1,
+    "value": "[-0.017, +0.043]"
+  },
+  "Photic_mci_b19_prephotic": {
+    "count": 5,
+    "value": "+0.012"
+  },
+  "Photic_mci_b19_prephotic_CI": {
+    "count": 1,
+    "value": "[-0.002, +0.027]"
+  },
+  "Photic_mci_b4_covariate": {
+    "count": 2,
+    "value": "+0.010"
+  },
+  "Photic_mci_b4_covariate_CI": {
+    "count": 1,
+    "value": "[-0.002, +0.022]"
+  },
+  "Photic_mci_b4_nophotic": {
+    "count": 3,
+    "value": "+0.020"
+  },
+  "Photic_mci_b4_nophotic_CI": {
+    "count": 1,
+    "value": "[+0.005, +0.036]"
+  },
+  "Photic_mci_b4_paper": {
+    "count": 3,
+    "value": "+0.016"
+  },
+  "Photic_mci_b4_paper_CI": {
+    "count": 1,
+    "value": "[+0.002, +0.031]"
+  },
+  "Photic_mci_b4_pathway": {
+    "count": 7,
+    "value": "+0.022"
+  },
+  "Photic_mci_b4_pathway_CI": {
+    "count": 1,
+    "value": "[-0.007, +0.051]"
+  },
+  "Photic_mci_b4_prephotic": {
+    "count": 3,
+    "value": "+0.014"
+  },
+  "Photic_mci_b4_prephotic_CI": {
+    "count": 1,
+    "value": "[+0.000, +0.028]"
+  },
+  "Photic_screening_b19_covariate": {
+    "count": 8,
+    "value": "+0.027"
+  },
+  "Photic_screening_b19_covariate_CI": {
+    "count": 1,
+    "value": "[+0.016, +0.039]"
+  },
+  "Photic_screening_b19_nophotic": {
+    "count": 20,
+    "value": "+0.041"
+  },
+  "Photic_screening_b19_nophotic_CI": {
+    "count": 1,
+    "value": "[+0.025, +0.056]"
+  },
+  "Photic_screening_b19_paper": {
+    "count": 20,
+    "value": "+0.041"
+  },
+  "Photic_screening_b19_paper_CI": {
+    "count": 3,
+    "value": "[+0.026, +0.056]"
+  },
+  "Photic_screening_b19_pathway": {
+    "count": 2,
+    "value": "+0.047"
+  },
+  "Photic_screening_b19_pathway_CI": {
+    "count": 1,
+    "value": "[+0.020, +0.073]"
+  },
+  "Photic_screening_b19_prephotic": {
+    "count": 9,
+    "value": "+0.037"
+  },
+  "Photic_screening_b19_prephotic_CI": {
+    "count": 1,
+    "value": "[+0.023, +0.052]"
+  },
+  "Photic_screening_b4_covariate": {
+    "count": 6,
+    "value": "+0.024"
+  },
+  "Photic_screening_b4_covariate_CI": {
+    "count": 1,
+    "value": "[+0.012, +0.036]"
+  },
+  "Photic_screening_b4_nophotic": {
+    "count": 20,
+    "value": "+0.041"
+  },
+  "Photic_screening_b4_nophotic_CI": {
+    "count": 1,
+    "value": "[+0.027, +0.056]"
+  },
+  "Photic_screening_b4_paper": {
+    "count": 6,
+    "value": "+0.036"
+  },
+  "Photic_screening_b4_paper_CI": {
+    "count": 2,
+    "value": "[+0.022, +0.050]"
+  },
+  "Photic_screening_b4_pathway": {
+    "count": 3,
+    "value": "+0.050"
+  },
+  "Photic_screening_b4_pathway_CI": {
+    "count": 1,
+    "value": "[+0.024, +0.077]"
+  },
+  "Photic_screening_b4_prephotic": {
+    "count": 6,
+    "value": "+0.036"
+  },
+  "Photic_screening_b4_prephotic_CI": {
+    "count": 2,
+    "value": "[+0.022, +0.050]"
   },
   "PlaceCentralDem": {
     "count": 3,
@@ -2312,7 +2620,7 @@
     "value": "+0.058"
   },
   "PlaceIncCentralScreen": {
-    "count": 8,
+    "count": 10,
     "value": "+0.034"
   },
   "PlaceIncEightDem": {
@@ -2324,15 +2632,19 @@
     "value": "+0.038"
   },
   "PlaceIncFourScreen": {
-    "count": 8,
+    "count": 9,
     "value": "+0.037"
   },
   "PlaceIncFrontalDem": {
-    "count": 2,
+    "count": 3,
     "value": "+0.062"
   },
+  "PlaceIncFrontalOneDem": {
+    "count": 1,
+    "value": "+0.061"
+  },
   "PlaceIncFrontalOneScreen": {
-    "count": 4,
+    "count": 5,
     "value": "+0.026"
   },
   "PlaceIncFrontalScreen": {
@@ -2344,7 +2656,7 @@
     "value": "+0.067"
   },
   "PlaceIncFullScreen": {
-    "count": 17,
+    "count": 20,
     "value": "+0.041"
   },
   "PlaceIncGanglionDem": {
@@ -2360,7 +2672,7 @@
     "value": "+0.066"
   },
   "PlaceIncInsightScreen": {
-    "count": 8,
+    "count": 9,
     "value": "+0.037"
   },
   "PlaceIncMuseDem": {
@@ -2368,31 +2680,39 @@
     "value": "+0.066"
   },
   "PlaceIncMuseScreen": {
-    "count": 4,
+    "count": 5,
     "value": "+0.039"
   },
   "PlaceIncOneAPDem": {
-    "count": 2,
+    "count": 3,
     "value": "+0.062"
   },
   "PlaceIncOneAPScreen": {
     "count": 5,
     "value": "+0.035"
   },
+  "PlaceIncPosteriorDem": {
+    "count": 1,
+    "value": "+0.061"
+  },
   "PlaceIncPosteriorScreen": {
     "count": 5,
     "value": "+0.033"
   },
   "PlaceIncTemporalDem": {
-    "count": 1,
+    "count": 3,
     "value": "+0.071"
   },
   "PlaceIncTemporalScreen": {
-    "count": 1,
+    "count": 2,
     "value": "+0.044"
   },
+  "PlaceIncTwoDem": {
+    "count": 2,
+    "value": "+0.072"
+  },
   "PlaceIncTwoScreen": {
-    "count": 17,
+    "count": 20,
     "value": "+0.041"
   },
   "PlaceInsightScreen": {
@@ -2464,23 +2784,23 @@
     "value": "[-0.032, -0.002]"
   },
   "PrepDiffEMGfreeFourDem": {
-    "count": 5,
+    "count": 7,
     "value": "+0.002"
   },
   "PrepDiffEMGfreeFourMCI": {
-    "count": 9,
+    "count": 11,
     "value": "-0.002"
   },
   "PrepDiffEMGfreeFourScreen": {
-    "count": 9,
+    "count": 11,
     "value": "-0.002"
   },
   "PrepDiffEMGfreeFullDem": {
-    "count": 5,
+    "count": 7,
     "value": "+0.002"
   },
   "PrepDiffEMGfreeFullMCI": {
-    "count": 5,
+    "count": 7,
     "value": "+0.002"
   },
   "PrepDiffEMGfreeFullScreen": {
@@ -2488,7 +2808,7 @@
     "value": "-0.003"
   },
   "PrepDiffNoICAFourDem": {
-    "count": 5,
+    "count": 7,
     "value": "+0.002"
   },
   "PrepDiffNoICAFourMCI": {
@@ -2496,7 +2816,7 @@
     "value": "+0.004"
   },
   "PrepDiffNoICAFourScreen": {
-    "count": 5,
+    "count": 7,
     "value": "+0.002"
   },
   "PrepDiffNoICAFullDem": {
@@ -2508,7 +2828,7 @@
     "value": "-0.020"
   },
   "PrepDiffNoICAFullScreen": {
-    "count": 4,
+    "count": 5,
     "value": "-0.017"
   },
   "PrepEMGfreeFourDem": {
@@ -2548,19 +2868,23 @@
     "value": "+0.066"
   },
   "PrepIncEMGfreeFourMCI": {
-    "count": 1,
+    "count": 3,
     "value": "+0.016"
   },
   "PrepIncEMGfreeFourScreen": {
-    "count": 4,
+    "count": 5,
     "value": "+0.039"
   },
+  "PrepIncEMGfreeFullDem": {
+    "count": 1,
+    "value": "+0.069"
+  },
   "PrepIncEMGfreeFullMCI": {
-    "count": 3,
+    "count": 5,
     "value": "+0.012"
   },
   "PrepIncEMGfreeFullScreen": {
-    "count": 8,
+    "count": 9,
     "value": "+0.037"
   },
   "PrepIncICAFourMCI": {
@@ -2568,7 +2892,7 @@
     "value": "+0.015"
   },
   "PrepIncICAFourScreen": {
-    "count": 8,
+    "count": 9,
     "value": "+0.037"
   },
   "PrepIncICAFullDem": {
@@ -2580,7 +2904,7 @@
     "value": "+0.017"
   },
   "PrepIncICAFullScreen": {
-    "count": 17,
+    "count": 20,
     "value": "+0.041"
   },
   "PrepIncNoICAFourDem": {
@@ -2588,7 +2912,7 @@
     "value": "+0.066"
   },
   "PrepIncNoICAFourMCI": {
-    "count": 1,
+    "count": 3,
     "value": "+0.016"
   },
   "PrepIncNoICAFourScreen": {
@@ -2596,7 +2920,7 @@
     "value": "+0.038"
   },
   "PrepIncNoICAFullDem": {
-    "count": 1,
+    "count": 3,
     "value": "+0.071"
   },
   "PrepIncNoICAFullMCI": {
@@ -2604,7 +2928,7 @@
     "value": "+0.008"
   },
   "PrepIncNoICAFullScreen": {
-    "count": 8,
+    "count": 10,
     "value": "+0.034"
   },
   "PrepNDem": {
@@ -2660,7 +2984,7 @@
     "value": "0.751"
   },
   "RevADB2Bipolar": {
-    "count": 2,
+    "count": 3,
     "value": "+0.077"
   },
   "RevADB2BipolarCI": {
@@ -2672,7 +2996,7 @@
     "value": "0.18"
   },
   "RevADB2Full": {
-    "count": 9,
+    "count": 11,
     "value": "-0.002"
   },
   "RevADBipolarVsFull": {
@@ -2712,7 +3036,7 @@
     "value": "16\\,mm"
   },
   "RevDedupDem": {
-    "count": 3,
+    "count": 4,
     "value": "+0.068"
   },
   "RevDedupDemCI": {
@@ -2720,7 +3044,7 @@
     "value": "[+0.045, +0.091]"
   },
   "RevDedupMCI": {
-    "count": 3,
+    "count": 5,
     "value": "+0.012"
   },
   "RevDedupMCICI": {
@@ -2736,7 +3060,7 @@
     "value": "+0.066"
   },
   "RevDedupRandomMCI": {
-    "count": 2,
+    "count": 3,
     "value": "+0.014"
   },
   "RevDedupRandomScreen": {
@@ -2744,7 +3068,7 @@
     "value": "+0.040"
   },
   "RevDedupScreen": {
-    "count": 8,
+    "count": 9,
     "value": "+0.037"
   },
   "RevDedupScreenCI": {
@@ -2908,7 +3232,7 @@
     "value": "[-0.054, +0.034]"
   },
   "RevExtTempFront": {
-    "count": 4,
+    "count": 5,
     "value": "+0.018"
   },
   "RevExtTempFrontCI": {
@@ -2916,7 +3240,7 @@
     "value": "[-0.030, +0.066]"
   },
   "RevFTDFourHolm": {
-    "count": 10,
+    "count": 12,
     "value": "0.012"
   },
   "RevFTDFourLoss": {
@@ -2952,11 +3276,11 @@
     "value": "0.159"
   },
   "RevFTDNoPoleMin": {
-    "count": 5,
+    "count": 7,
     "value": "0.071"
   },
   "RevFTDPoleWithin": {
-    "count": 2,
+    "count": 5,
     "value": "0.050"
   },
   "RevGapBrainLat": {
@@ -2968,7 +3292,7 @@
     "value": "4.7"
   },
   "RevIncBrainLatb19": {
-    "count": 3,
+    "count": 4,
     "value": "+0.054"
   },
   "RevIncBrainLatb19CI": {
@@ -2976,7 +3300,7 @@
     "value": "[-0.021, +0.130]"
   },
   "RevIncBrainLatb4": {
-    "count": 2,
+    "count": 4,
     "value": "+0.091"
   },
   "RevIncBrainLatb4CI": {
@@ -2984,7 +3308,7 @@
     "value": "[-0.009, +0.192]"
   },
   "RevIncPADICb19": {
-    "count": 3,
+    "count": 4,
     "value": "+0.068"
   },
   "RevIncPADICb19CI": {
@@ -3000,7 +3324,7 @@
     "value": "[-0.044, +0.159]"
   },
   "RevInheritGain": {
-    "count": 20,
+    "count": 23,
     "value": "0.041"
   },
   "RevInheritHolm": {
@@ -3028,7 +3352,7 @@
     "value": "257"
   },
   "RevNoOverlapScreenInc": {
-    "count": 4,
+    "count": 5,
     "value": "+0.018"
   },
   "RevNoOverlapScreenIncCI": {
@@ -3036,11 +3360,11 @@
     "value": "[-0.020, +0.058]"
   },
   "RevPair_AD_b2_vs_b19": {
-    "count": 9,
+    "count": 11,
     "value": "-0.002"
   },
   "RevPair_AD_b2_vs_frontal1": {
-    "count": 2,
+    "count": 3,
     "value": "+0.077"
   },
   "RevPair_AD_b2_vs_ganglion": {
@@ -3052,7 +3376,7 @@
     "value": "-0.008"
   },
   "RevPair_AD_b2_vs_muse": {
-    "count": 5,
+    "count": 6,
     "value": "+0.003"
   },
   "RevPair_AD_b2_vs_r_frontal": {
@@ -3192,11 +3516,11 @@
     "value": "+0.004"
   },
   "RevSecondSplitInc": {
-    "count": 1,
+    "count": 2,
     "value": "+0.001"
   },
   "RevStressAtMost": {
-    "count": 5,
+    "count": 7,
     "value": "0.028"
   },
   "RevStressCleanFour": {
@@ -3204,7 +3528,7 @@
     "value": "0.758"
   },
   "RevStressContact": {
-    "count": 6,
+    "count": 7,
     "value": "0.044"
   },
   "RevStressContactCI": {
@@ -3212,7 +3536,7 @@
     "value": "[0.025, 0.063]"
   },
   "RevStressContactFull": {
-    "count": 15,
+    "count": 19,
     "value": "0.002"
   },
   "RevStressDemClean": {
@@ -3226,6 +3550,10 @@
   "RevStressDemSevere": {
     "count": 6,
     "value": "+0.042"
+  },
+  "RevStressDisplace": {
+    "count": 1,
+    "value": "-0.007"
   },
   "RevStressMains": {
     "count": 3,
@@ -3248,7 +3576,7 @@
     "value": "+0.007"
   },
   "RevStressSevereDevice": {
-    "count": 4,
+    "count": 6,
     "value": "+0.024"
   },
   "RevStressShort": {
@@ -3338,6 +3666,10 @@
   "RevStressTab_b19_noise2_device": {
     "count": 4,
     "value": "0.736"
+  },
+  "RevStressTab_b19_noise5_clinic": {
+    "count": 1,
+    "value": "0.717"
   },
   "RevStressTab_b19_noise5_device": {
     "count": 3,
@@ -4020,7 +4352,7 @@
     "value": "0.56"
   },
   "SensEOAD": {
-    "count": 11,
+    "count": 12,
     "value": "0.71"
   },
   "SensLOAD": {
@@ -4040,7 +4372,7 @@
     "value": "0.60"
   },
   "SensNormEOAD": {
-    "count": 11,
+    "count": 12,
     "value": "0.71"
   },
   "SensNormLOAD": {
@@ -4088,7 +4420,7 @@
     "value": "0.76"
   },
   "SpanDigitFourDem": {
-    "count": 2,
+    "count": 4,
     "value": "0.016"
   },
   "SpanDigitFourScreen": {
@@ -4100,7 +4432,7 @@
     "value": "0.004"
   },
   "SpanDigitFullScreen": {
-    "count": 10,
+    "count": 11,
     "value": "0.007"
   },
   "SpanPlaceDem": {
@@ -4208,11 +4540,11 @@
     "value": "-0.088"
   },
   "SubCompSMI": {
-    "count": 1,
+    "count": 2,
     "value": "+0.019"
   },
   "SubDeepScreen": {
-    "count": 6,
+    "count": 8,
     "value": "+0.025"
   },
   "SubDem": {
@@ -4288,7 +4620,7 @@
     "value": "[-0.082, +0.172]"
   },
   "WorstRegion": {
-    "count": 29,
+    "count": 28,
     "value": "frontal"
   },
   "YoudenAgeDem": {
